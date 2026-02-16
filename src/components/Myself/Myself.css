@@ -1,0 +1,19 @@
+#main 
+{
+    width: 400px;
+    border:1px solid black;
+    text-align: center;
+    background-color: rgb(66, 66, 66);
+    color: white;
+    border-radius: 10px ;
+}
+ #main img{
+    margin-top: 10px;
+    width: 300px;
+ }
+#container_myself
+{
+    margin-top: 40px ;
+    display: flex;
+    justify-content: center;
+}
